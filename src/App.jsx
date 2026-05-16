@@ -1494,7 +1494,7 @@
 
 // src/App.jsx
 import React from 'react';
-import Home from './pages/Home';
+import Home from './pages/home';
 import './index.css'
 import './styles/animations.css';
 

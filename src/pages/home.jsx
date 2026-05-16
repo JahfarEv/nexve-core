@@ -1,7 +1,7 @@
 // src/pages/Home.jsx
 import React from 'react';
 import { Layout } from '../components/layout/Layout';
-import { Hero, TechStrip, Services, Benefits, Testimonials, Work, Contact } from '../components/sections';
+import { Hero, TechStrip, Services, Benefits, Testimonials,  Contact } from '../components/sections';
 
 const Home = () => {
   return (
